@@ -193,3 +193,9 @@ Successfully installed confluent-kafka-2.1.1
 | Topic Count          |                                                      3 |
 +----------------------+--------------------------------------------------------+
 ```
+
+```
+(env) @ponskillhub ➜ /workspaces/Kafka (main) $ confluent api-key use M5JMZF2BDZ4VPU5F --resource lkc-q8896p
+Using API Key "M5JMZF2BDZ4VPU5F".
+```
+
