@@ -199,3 +199,14 @@ Successfully installed confluent-kafka-2.1.1
 Using API Key "M5JMZF2BDZ4VPU5F".
 ```
 
+# kafka connect
+
+```
+confluent kafka topic consume --from-beginning inventory
+```
+
+# schema registry
+
+```
+server process external to the broker
+```
